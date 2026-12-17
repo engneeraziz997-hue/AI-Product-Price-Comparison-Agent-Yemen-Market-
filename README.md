@@ -176,6 +176,11 @@ print(result["messages"][-1].content)
 
 ---
 
+
+## الرخصة (License)
+
+هذا المشروع مرخّص بموجب **رخصة MIT (MIT License)**).
+
 ## المطور
 
 **عبدالعزيز الزمر (Abdulaziz Al-Zomor)**
